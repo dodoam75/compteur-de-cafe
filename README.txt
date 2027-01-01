@@ -3,17 +3,26 @@
 
 Verifie que tu as bien python3 et PyQt6 installer sinon il ne risque de ne pas fonctionner les icon risque aussi de ne pas fonctionner regarde le chapitre modifaction pour savoir comment les affiche corectement
 
+Pour verifier si il sont la tu as ces commande : 
+
+Kubuntu, Ubuntu, Debian, KDE Neon, Mint : " dpkg -s python3 python3-pyqt6 | grep -E '^(Package|Status|Version)' "
+
+Fedora : " rpm -q python3 python3-pyqt6 "
+
+Arch, Manjaro, EndeavourOS " pacman -Q python python-pyqt6 "
+
+openSUSE " rpm -q python3 python3-PyQt6 "
+
 
 Pour les installer tu as ces commande :
 
+Kubuntu, Ubuntu, Debian, KDE Neon, Mint : " sudo apt update && sudo apt install python3 python3-pyqt6 "
 
-Kubuntu, Ubuntu, Debian, KDE Neon, Mint : "sudo apt update && sudo apt install python3 python3-pyqt6"
+Fedora : " sudo dnf install python3 python3-pyqt6 "
 
-Fedora : "sudo dnf install python3 python3-pyqt6"
+Arch, Manjaro, EndeavourOS : " sudo pacman -Syu python python-pyqt6 "
 
-Arch, Manjaro, EndeavourOS : "sudo pacman -Syu python python-pyqt6"
-
-openSUSE : "sudo zypper install python3 python3-PyQt6"
+openSUSE : " sudo zypper install python3 python3-PyQt6 "
 
 
 
