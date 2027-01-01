@@ -494,7 +494,7 @@ def charger_icone():
     image = lecteur.read()
     if image.isNull():
         print("Image illisible :", lecteur.errorString())
-        return QIcon.fromTheme("face-smile")
+        return QIcon.fromTheme("coffee")
     image = image.scaled(128, 128, Qt.AspectRatioMode.KeepAspectRatio,
                          Qt.TransformationMode.SmoothTransformation)
     return QIcon(QPixmap.fromImage(image))
