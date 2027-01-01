@@ -56,4 +56,7 @@ Pour changer les formes on modifira les ligne 33 à 61 du fichier "compteur_cafe
 Pour changer l'icon on modifira la ligne 488 du fichier "compteur_cafe.py" et la ligne 26 du fichier "install.sh" avec le chemin vers l'image (en png)
 
 
+© 2027 - Tous droits réservés - Armand Gratier de Saint Louis.
+
+
 !!Attention!! Apres chaque modification il faudra refaire le prossécuse d'installation avec cd et sh
