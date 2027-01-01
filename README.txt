@@ -20,7 +20,7 @@ openSUSE : "sudo zypper install python3 python3-PyQt6"
 .............. Instalation ..............
 
 
-Telecharger le fichier dans "Téléchargement" depuis github si il ne vienne pas de la je ne peux garantire sont fonctionnement ()
+Telecharger le fichier dans "Téléchargement" depuis github si il ne vienne pas de la je ne peux garantire sont fonctionnement (https://github.com/dodoam75/compteur-de-cafe)
 
 Accède au fichier avec :
     " cd ~/Téléchargements "
