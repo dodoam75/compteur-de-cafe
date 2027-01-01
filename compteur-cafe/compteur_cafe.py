@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# © 2027 - Tous droits réservés - Armand Gratier de Saint Louis.
 """Compteur de café pour KDE Plasma (PyQt6 + SQLite) — thème TETO : noir / rose / rouge / orange."""
 import csv
 import os
