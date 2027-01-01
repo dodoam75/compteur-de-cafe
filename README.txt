@@ -1,7 +1,7 @@
 .............. Avant Instalation ..............
 
 
-Verifie que tu as bien python3 et PyQt6 installer sinon il ne risque de ne pas fonctionner
+Verifie que tu as bien python3 et PyQt6 installer sinon il ne risque de ne pas fonctionner les icon risque aussi de ne pas fonctionner regarde le chapitre modifaction pour savoir comment les affiche corectement
 
 
 Pour les installer tu as ces commande :
