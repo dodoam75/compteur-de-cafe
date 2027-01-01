@@ -1,5 +1,6 @@
 #!/bin/sh
 # Installe le compteur de café pour l'utilisateur courant (sans sudo).
+# © 2027 - Tous droits réservés - Armand Gratier de Saint Louis.
 set -e
 SRC=$(cd "$(dirname "$0")" && pwd)
 DATA="${XDG_DATA_HOME:-$HOME/.local/share}"
